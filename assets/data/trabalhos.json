@@ -1,5 +1,113 @@
 [
   {
+    "id": "armario-alto-branco-para-cozinha",
+    "titulo": "Armário alto branco para cozinha",
+    "categoria": "cozinhas",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/cozinhas/Armário alto branco para cozinha.jpg",
+    "assinatura": "192eb2ce875f"
+  },
+  {
+    "id": "cozinha-azul-com-geladeira-branca",
+    "titulo": "Cozinha azul com geladeira branca",
+    "categoria": "cozinhas",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/cozinhas/Cozinha azul com geladeira branca.jpg",
+    "assinatura": "9684f7fb5528"
+  },
+  {
+    "id": "cozinha-bege-com-bancada-preta",
+    "titulo": "Cozinha bege com bancada preta",
+    "categoria": "cozinhas",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/cozinhas/Cozinha bege com bancada preta.jpg",
+    "assinatura": "2a68655df020"
+  },
+  {
+    "id": "cozinha-cinza-com-pastilha",
+    "titulo": "Cozinha cinza com pastilha",
+    "categoria": "cozinhas",
+    "w": 1050,
+    "h": 1400,
+    "origem": "fotos/cozinhas/Cozinha cinza com pastilha.jpg",
+    "assinatura": "f7a7ed3c49bf"
+  },
+  {
+    "id": "cozinha-compacta-com-aereo-ripado",
+    "titulo": "Cozinha compacta com aéreo ripado",
+    "categoria": "cozinhas",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/cozinhas/Cozinha compacta com aéreo ripado.jpg",
+    "assinatura": "58a11ba784d2"
+  },
+  {
+    "id": "armario-de-canto-com-nichos",
+    "titulo": "Armário de canto com nichos",
+    "categoria": "armarios",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/guarda-roupas-e-armarios/Armário de canto com nichos.jpg",
+    "assinatura": "7b4621c7a626"
+  },
+  {
+    "id": "guarda-roupa-branco-de-canto",
+    "titulo": "Guarda-roupa branco de canto",
+    "categoria": "armarios",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/guarda-roupas-e-armarios/Guarda-roupa branco de canto.jpg",
+    "assinatura": "e20bb2c9217b"
+  },
+  {
+    "id": "guarda-roupa-com-portas-de-vidro",
+    "titulo": "Guarda-roupa com portas de vidro",
+    "categoria": "armarios",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/guarda-roupas-e-armarios/Guarda-roupa com portas de vidro.jpg",
+    "assinatura": "f99ba9936e84"
+  },
+  {
+    "id": "guarda-roupa-de-4-portas-madeira-e-branco",
+    "titulo": "Guarda-roupa de 4 portas madeira e branco",
+    "categoria": "armarios",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/guarda-roupas-e-armarios/Guarda-roupa de 4 portas madeira e branco.jpg",
+    "assinatura": "e054294a27c8"
+  },
+  {
+    "id": "quarto-com-cama-box-e-guarda-roupa",
+    "titulo": "Quarto com cama box e guarda-roupa",
+    "categoria": "armarios",
+    "w": 1400,
+    "h": 788,
+    "origem": "fotos/guarda-roupas-e-armarios/Quarto com cama box e guarda-roupa.jpg",
+    "assinatura": "ff510a1ec62e"
+  },
+  {
+    "id": "quarto-planejado-com-escrivaninha",
+    "titulo": "Quarto planejado com escrivaninha",
+    "categoria": "armarios",
+    "w": 1400,
+    "h": 788,
+    "origem": "fotos/guarda-roupas-e-armarios/Quarto planejado com escrivaninha.jpg",
+    "assinatura": "3bccb622bc1d"
+  },
+  {
+    "id": "painel-de-tv-com-led-e-espelho",
+    "titulo": "Painel de TV com LED e espelho",
+    "categoria": "paineis",
+    "w": 787,
+    "h": 1400,
+    "origem": "fotos/paineis-e-racks/Painel de TV com LED e espelho.jpg",
+    "assinatura": "742451713434"
+  },
+  {
     "id": "cozinha-com-aereos-de-vidro-2",
     "titulo": "Cozinha com aéreos de vidro",
     "categoria": "cozinhas",
